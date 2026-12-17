@@ -1,3 +1,4 @@
+
 sources:
   - name: landing
     database: DBT_DB
@@ -15,3 +16,15 @@ sources:
 
       - name: employees
         identifier: employees
+
+      - name: products
+        identifier: products
+
+      - name: stores
+        identifier: stores
+
+      - name: suppliers
+        identifier: suppliers
+
+      - name: dates
+        identifier: dates
